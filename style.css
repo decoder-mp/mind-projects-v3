@@ -1,0 +1,190 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Century Gothic", sans-serif;
+  background: linear-gradient(to bottom, #ff914d, #ffb347, #ffc3a0, #1c1c1c);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  color: #fff;
+}
+
+/* Overlay */
+.overlay {
+  width: 100%;
+  max-width: 540px;
+  margin: 30px;
+  padding: 25px;
+  background: linear-gradient(to bottom right, rgba(255, 120, 40, 0.25), rgba(0, 0, 0, 0.65));
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+header .logo {
+  font-size: 2.4rem;
+  text-shadow: 0 0 8px rgba(255, 180, 80, 0.9);
+}
+header h1 {
+  margin: 5px 0;
+  font-size: 1.8rem;
+  color: #ffe29f;
+  text-shadow: 0 0 6px rgba(255, 180, 80, 0.7);
+}
+.subtitle {
+  font-size: 1rem;
+  color: #ffdca8;
+  opacity: 0.85;
+}
+
+/* Digital Clock */
+.digital-clock {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 20px 0;
+  color: #ffecb3;
+  text-shadow: 0 0 12px rgba(255, 200, 80, 0.9);
+}
+
+/* Generic Button Styles */
+.btn {
+  display: block;
+  margin: 15px auto;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.primary {
+  background: linear-gradient(45deg, #f39c12, #f1c40f);
+  color: white;
+  box-shadow: 0 0 12px rgba(243, 156, 18, 0.6);
+}
+.primary:hover {
+  background: linear-gradient(45deg, #f1c40f, #f39c12);
+  transform: scale(1.07);
+}
+.primary:active {
+  background: #d68910;
+}
+.primary:disabled {
+  background: #777;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Success Button */
+.success-btn {
+  background: linear-gradient(45deg, #ff9800, #ffc107);
+  color: #fff;
+  box-shadow: 0 0 18px rgba(255, 200, 50, 0.8);
+  animation: pulse 2s infinite;
+}
+.success-btn:hover {
+  background: linear-gradient(45deg, #ffc107, #ff9800);
+  transform: scale(1.08);
+}
+.success-btn:active {
+  background: #e67e22;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 12px rgba(255, 200, 50, 0.6); }
+  50% { box-shadow: 0 0 28px rgba(255, 220, 80, 1); }
+  100% { box-shadow: 0 0 12px rgba(255, 200, 50, 0.6); }
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+ul li {
+  margin: 14px 0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+ul li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Success Message */
+.success {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ffeaa7;
+}
+
+/* Notes */
+.notes {
+  margin-top: 25px;
+}
+.notes h3 {
+  font-size: 1.1rem;
+}
+.notes textarea {
+  width: 100%;
+  min-height: 100px;
+  border-radius: 10px;
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  resize: none;
+}
+
+/* Footer */
+footer {
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #fff6c4;
+}
+
+/* Hidden */
+.hidden {
+  display: none;
+}
+.more-projects {
+  margin-top: 30px;
+  text-align: center;
+  color: #ffe6b3;
+  font-size: 1rem;
+}
+
+.link-btn {
+  background: transparent;
+  border: 2px solid #ffa726;
+  color: #ffa726;
+  margin-top: 10px;
+  padding: 10px 22px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+.link-btn:hover {
+  background: #ffa726;
+  color: #1c1c1c;
+  transform: scale(1.05);
+}
+.link-btn:active {
+  background: #ff8f00;
+  color: #fff;
+}

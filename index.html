@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mira — Mind Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="overlay">
+    <div class="app-container">
+      
+      <!-- Header -->
+      <header>
+        <div class="logo">🌅</div>
+        <h1>Mira — Mind Projects</h1>
+        <p class="subtitle">A journey in time, presence, and reflection</p>
+      </header>
+
+      <!-- Digital Clock -->
+      <div class="digital-clock" id="digitalClock">00:00:00</div>
+
+      <!-- Tasks -->
+      <div class="tasks">
+        <button id="revealTask" class="btn primary">✨ Reveal First Step</button>
+        <ul id="taskList"></ul>
+        <div id="successMessage" class="success hidden">
+          <p>🌅 You did it! Step closer to your Higher Self.</p>
+          <button class="btn success-btn">Continue the Journey</button>
+        </div>
+      </div>
+
+      <!-- Notes -->
+      <div class="notes">
+        <h3>📝 Notes</h3>
+        <textarea id="notesArea" placeholder="Write today’s reflections here..."></textarea>
+      </div>
+      <!-- More Projects -->
+        <div class="more-projects">
+        <p>📚 Explore more of my works:</p>
+        <a href="https://yourlinkhere.com" target="_blank" class="btn link-btn">Read My Other Books</a>
+        </div>
+
+      <!-- Footer -->
+      <footer>
+        <p>Authored by <strong>@truthdecoder</strong></p>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
